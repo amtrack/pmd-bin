@@ -27,7 +27,7 @@
     "java-caller": "7.0.0"
   },
   "devDependencies": {
-    "adm-zip": "0.6.1"
+    "adm-zip": "0.7.2"
   },
   "pmdVersion": "7.28.0"
 }
